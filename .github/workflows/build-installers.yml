@@ -18,7 +18,7 @@ jobs:
         include:
           - os: windows-2022
             artifact: windows
-          - os: macos-14
+          - os: macos-15
             artifact: macos
 
     steps:
